@@ -302,8 +302,8 @@ button.dc.hid{cursor:pointer}button.dc.hid:hover{border-color:var(--cy)}
 .dopt.sw{font-size:18px;text-transform:capitalize}.dopt.sw i{width:22px;height:22px;border-radius:6px;background:var(--tc)}
 .dopt.ok{border-color:var(--cy);box-shadow:0 0 0 3px var(--cy)}.dopt.bad{border-color:var(--co);box-shadow:0 0 0 3px var(--co)}
 .epads{display:grid;gap:12px;margin:10px auto 0}
-.epad{aspect-ratio:1;border-radius:22px;background:var(--tc);opacity:.32;font-size:28px;font-weight:800;color:#0a1719;transition:opacity .08s,transform .08s}
-.epad.lit{opacity:1;transform:scale(1.06);box-shadow:0 0 26px var(--tc)}
+.epad{aspect-ratio:1;border-radius:22px;background:var(--tc);opacity:.32;font-size:28px;font-weight:800;color:#0a1719;transition:opacity .08s;box-shadow:inset 0 0 0 0 transparent}
+.epad.lit{opacity:1;box-shadow:inset 0 0 0 5px rgba(255,255,255,.9),inset 0 0 30px rgba(255,255,255,.55)}
 .epad.want{opacity:1;outline:4px dashed #fff;outline-offset:3px}.epad.miss{opacity:.8;outline:4px solid var(--co);outline-offset:3px}
 .xrule{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px 14px;margin-bottom:10px;text-align:center}
 .xrule b{display:block;font-size:22px;color:var(--su)}.xrule span{color:var(--dim);font-size:15px}
@@ -1489,7 +1489,7 @@ const CONFIG={
  feedback:'https://tally.so/r/kbYeOo', // feedback form link, e.g. 'https://tally.so/r/abc123'
  launch:'2026-12-11' // Gauntlet #1 is played on this date
 };
-const APP_VERSION='v12-13b'; /* change with every upload, e.g. v12-14a */
+const APP_VERSION='v12-23a'; /* change with every upload, e.g. v12-14a */
 const PREVIEW='https://claude.ai/artifact/Vxh4kir38ncNFs51TwbaSn';
 const isPreview=()=>!/^https?:$/.test(location.protocol)||/claude|anthropic|usercontent|^localhost$|^127\./.test(location.hostname||'');
 function siteURL(){if(CONFIG.site)return CONFIG.site.replace(/\/?$/,'/');return isPreview()?PREVIEW:location.origin+location.pathname}
