@@ -1,5 +1,5 @@
 /* MENTIQ offline support. Change VERSION whenever the site files change. */
-const VERSION = 'mentiq-2026-12-29e';
+const VERSION = 'mentiq-2026-12-29g';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'privacy.html',
   'fonts/outfit-400.woff2', 'fonts/outfit-500.woff2', 'fonts/outfit-600.woff2', 'fonts/outfit-800.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png',
