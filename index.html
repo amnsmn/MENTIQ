@@ -155,7 +155,7 @@ details.daily summary h2::after{content:" ▾";color:var(--dim);font-size:16px}d
 </div>
 <div class="card">
   <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="2" y="2" width="92" height="92" rx="22" fill="#112529"/><g font-family="Outfit" font-weight="800" text-anchor="middle"><rect x="12" y="34" width="22" height="26" rx="4" fill="#f3ecd9"/><text x="23" y="53" font-size="17" fill="#1c1c1c">L</text><rect x="37" y="34" width="22" height="26" rx="4" fill="#f3ecd9"/><text x="48" y="53" font-size="17" fill="#1c1c1c">E</text><rect x="62" y="34" width="22" height="26" rx="4" fill="#dbe8ff"/><text x="73" y="53" font-size="17" fill="#1c1c1c">X</text></g><rect x="37" y="14" width="22" height="17" rx="4" fill="#ff6a4d"/><rect x="37" y="63" width="22" height="17" rx="4" fill="#4be3c8"/></svg>
-  <div><h3>LEX<span class="iqc">IQ</span></h3><p>A crossword game with a twist. Build words on the board in 8 turns, land on the bonus squares and beat the target score.</p><div class="tiers" data-m="l"></div><p class="tdesc" data-m="l"></p><button class="btn go" data-act="play" data-m="l">Play LEXIQ</button></div>
+  <div><h3>LEX<span class="iqc">IQ</span></h3><p>A crossword game with a twist. Build words on the board in 5 to 8 turns, land on the bonus squares and beat the target score.</p><div class="tiers" data-m="l"></div><p class="tdesc" data-m="l"></p><button class="btn go" data-act="play" data-m="l">Play LEXIQ</button></div>
 </div>
 <div class="card">
   <svg viewBox="0 0 96 96" aria-hidden="true"><g stroke="#24474e" stroke-width="4" stroke-linecap="round"><line x1="16" y1="16" x2="80" y2="16"/><line x1="16" y1="48" x2="80" y2="48"/><line x1="16" y1="80" x2="80" y2="80"/><line x1="16" y1="16" x2="16" y2="80"/><line x1="48" y1="16" x2="48" y2="80"/><line x1="80" y1="16" x2="80" y2="80"/></g><g stroke="#4be3c8" stroke-width="5" stroke-linecap="round"><line x1="16" y1="16" x2="16" y2="48"/><line x1="16" y1="48" x2="48" y2="48"/><line x1="48" y1="48" x2="48" y2="80"/></g><rect x="22" y="40" width="20" height="16" rx="5" fill="#4be3c8"/><text x="32" y="52" text-anchor="middle" font-family="Outfit" font-weight="800" font-size="10" fill="#04211c">×2</text><rect x="54" y="8" width="20" height="16" rx="5" fill="#16303a" stroke="#24474e"/><text x="64" y="20" text-anchor="middle" font-family="Outfit" font-weight="800" font-size="10" fill="#ff8f78">−3</text><circle cx="16" cy="16" r="8" fill="#0f3b3a" stroke="#4be3c8" stroke-width="2"/><circle cx="48" cy="80" r="8" fill="#4be3c8"/><circle cx="80" cy="80" r="9" fill="#3a3010" stroke="#ffd447" stroke-width="2.5"/><text x="80" y="84" text-anchor="middle" font-family="Outfit" font-weight="800" font-size="9" fill="#ffd447">24</text></svg>
@@ -344,9 +344,13 @@ button.dc.hid{cursor:pointer}button.dc.hid:hover{border-color:var(--cy)}
 .btn.co{background:var(--co);color:#2a0d08;border-color:var(--co)}
 .cqaz{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin-top:8px}.cqaz span{background:var(--panel);border:1px solid var(--line);border-radius:8px;text-align:center;font-size:11px;color:var(--cy);padding:3px 0;line-height:1.2}.cqaz b{display:block;color:var(--ink);font-size:13px}
 .cqh{color:var(--co);letter-spacing:2px}.cqh .off{color:var(--line)}
-.lxtop{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-size:14px;color:var(--dim);margin-bottom:4px}.lxtop b{color:var(--ink)}.lxspr.low{color:var(--co);font-weight:800}
+.lxtop{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-size:14px;color:var(--dim);margin-bottom:4px}.lxtop b{color:var(--ink)}.lxspr.low{color:var(--co);font-weight:800}.lxtop b.lxlast{color:var(--co)}
 .lxdir{background:rgba(255,212,71,.08);border:1px solid rgba(255,212,71,.45);border-radius:12px;padding:7px 10px;margin:4px 0 6px}.lxdir b{color:var(--su)}.lxdir p{margin:2px 0 0;font-size:13px}.lxdb{font-size:12px;color:var(--su);font-weight:700}
-.lxgrid{display:grid;grid-template-columns:repeat(11,1fr);gap:2px;max-width:460px;margin:4px auto}
+.lxgrid{display:grid;grid-template-columns:repeat(11,1fr);gap:2px;max-width:460px;margin:0 auto;position:relative}
+.lxvp{margin:4px 0}@media(max-width:600px){.lxvp{width:100vw;margin-left:calc(50% - 50vw);padding:0 3px;box-sizing:border-box}}
+.lxvp.zoom{overflow:auto;max-height:min(100vw,60vh);-webkit-overflow-scrolling:touch;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.lxgrid.zoom{width:170%;max-width:none;gap:3px}
+.lxgrid.zoom .lxc i{font-size:12px}.lxgrid.zoom .lxc.t b{font-size:24px}.lxgrid.zoom .lxc.t small{font-size:10px;right:3px;bottom:2px}
+.lxzbtn{font:inherit;font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}.lxzbtn[aria-pressed=true]{border-color:var(--cy);color:var(--cy)}
 .lxc{aspect-ratio:1;border:1px solid var(--line);background:#0f2124;border-radius:4px;padding:0;color:var(--dim);font:inherit;display:flex;align-items:center;justify-content:center;position:relative;min-width:0;line-height:1;cursor:pointer}
 .lxc i{font-style:normal;font-size:clamp(7px,2.2vw,10px);font-weight:800;white-space:nowrap}
 .lxc.p-DL,.lxlg.p-DL i{background:#163a54;color:#8fd0ff;border-color:#2b6286}.lxc.p-TL,.lxlg.p-TL i{background:#2c2a66;color:#b3b0ff;border-color:#4a46a0}
@@ -1301,7 +1305,8 @@ function tutK(d){return cqBuild(d.tier,d.words,rng('ktrain'+d.words.join('')),{h
 /* Amin's crossword game, rebuilt for MENTIQ. 11×11 board, 7-tile rack, 8 turns.
    Sprout: plain crossword with 2L/2W · Climber: + 3L/3W and one Directive per turn
    Ace: + Flow Streak multiplier and Logic Gates (V×3, C×3) · Wizard: + Quantum Flip tiles and Shift Nodes, optional 45 s turns. */
-const LX_N=11,LX_TURNS=8,LX_HINTS=3,LX_SPRINT=45;
+const LX_N=11,LX_TURNS_T=[5,6,7,8],LX_HINTS_T=[2,3,3,3],LX_SPRINT=45;
+const lxPhone=()=>innerWidth<600||matchMedia('(pointer:coarse)').matches;
 const LX_VAL={A:1,B:3,C:3,D:2,E:1,F:4,G:2,H:4,I:1,J:8,K:5,L:1,M:3,N:1,O:1,P:3,Q:10,R:1,S:1,T:1,U:1,V:4,W:4,X:8,Y:4,Z:10};
 const LX_DIST={A:9,B:2,C:3,D:4,E:12,F:2,G:3,H:2,I:8,J:1,K:2,L:5,M:3,N:6,O:8,P:3,Q:1,R:6,S:5,T:6,U:4,V:2,W:2,X:1,Y:2,Z:1};
 const LX_PAIRS=[['A','E'],['I','O'],['E','U'],['S','T'],['R','N'],['L','D'],['C','P'],['M','B'],['G','H'],['F','W'],['K','Y'],['V','D'],['S','R'],['A','O'],['T','N']];
@@ -1311,7 +1316,7 @@ const LX_ON=[['START','DW','DL'],['START','DW','DL','TW','TL'],['START','DW','DL
 const LX_FEAT=[{dir:0,streak:0,flip:0},{dir:1,streak:0,flip:0},{dir:1,streak:1,flip:0},{dir:1,streak:1,flip:1}];
 const LX_SHORT={START:'★',DW:'2W',DL:'2L',TW:'3W',TL:'3L',VG:'V×3',CG:'C×3',SHIFT:'⚡'};
 const LX_NAME={START:'Centre star: 2× word',DW:'Double word',DL:'Double letter',TW:'Triple word',TL:'Triple letter',VG:'Vowel gate: a vowel here scores 3× +8',CG:'Consonant gate: a consonant here scores 3× +8',SHIFT:'Shift node: +10 and a new tile becomes a Flip tile'};
-const LX_TARGET=[[50,85],[95,160],[130,210],[150,250]];
+const LX_TARGET=[[30,55],[70,120],[120,200],[150,250]];
 const lxVow=c=>'AEIOU'.includes(c);
 const lxStreak=s=>s<=0?1:s===1?1.25:s===2?1.5:s===3?1.75:2;
 let LXD=null,LXP=null;
@@ -1337,7 +1342,7 @@ function lxBag(tier,r){
 }
 function lxNew(tier,seed,opt={}){
  const r=rng('lx'+tier+seed),L={tier,r,dr:rng('lxd'+tier+seed),board:[...Array(LX_N)].map(()=>Array(LX_N).fill(null)),drafts:[],rack:[],bag:[],turn:1,score:0,streak:0,peak:0,dirDone:0,
-  best:null,log:[],sel:null,cur:null,swap:false,swapSel:new Set(),hints:LX_HINTS,hintsUsed:0,hint:null,msg:'',msgT:'',dir:null,last:new Set(),sprintLeft:LX_SPRINT,lesson:opt.lesson||null};
+  turns:LX_TURNS_T[tier],best:null,log:[],sel:null,cur:null,swap:false,swapSel:new Set(),zoom:false,zoomAuto:false,focus:null,hints:LX_HINTS_T[tier],hintsUsed:0,hint:null,msg:'',msgT:'',dir:null,last:new Set(),sprintLeft:LX_SPRINT,lesson:opt.lesson||null};
  L.bag=lxBag(tier,r);
  if(opt.rack){L.rack=opt.rack.split('').map(c=>({id:'t'+(lxId++),L:c,p:LX_VAL[c]}))}
  else{L.rack=L.bag.splice(0,7);if(LX_FEAT[tier].flip&&!L.rack.some(t=>t.flip))L.rack[6]=lxFlipTile(L.rack[6].L)}
@@ -1471,15 +1476,25 @@ function lxDraw(){
  const rack=L.rack.map(t=>`<div class="lxrt"><button class="lxtile${t.flip?' flip':''}${L.sel===t.id?' sel':''}${L.swap&&L.swapSel.has(t.id)?' swp':''}" data-lx="rack" data-v="${t.id}"><b>${t.L}</b><small>${t.p}</small>${t.flip?`<em>/${t.alt}</em>`:''}</button>${t.flip&&!L.swap?`<button class="lxfl" data-lx="flip" data-v="${t.id}" aria-label="Flip to ${t.alt}">⇄ ${t.alt}</button>`:''}</div>`).join('');
  const F=LX_FEAT[T];
  const dirHTML=L.dir?`<div class="lxdir"><div><b>${L.dir.t}</b> <span class="lxdb">+${L.dir.b}${F.streak?` · ${lxStreak(L.streak+1)}×`:''}</span></div><p>${L.dir.d}</p></div>`:'';
- const top=`<div class="lxtop"><span>Turn <b>${Math.min(L.turn,LX_TURNS)}</b>/${LX_TURNS}</span><span>Score <b class="num">${L.score}</b></span>${F.streak?`<span>Flow <b>${lxStreak(L.streak)}×</b></span>`:''}<span>Bag ${L.bag.length}</span>${L.sprint?`<span class="lxspr${L.sprintLeft<=10?' low':''}">⏱ ${L.sprintLeft}s</span>`:''}</div>`;
+ const top=`<div class="lxtop"><span>${L.turn>=L.turns?'<b class="lxlast">Last turn</b>':`Turn <b>${L.turn}</b> of ${L.turns}`}</span><span>Score <b class="num">${L.score}</b></span>${F.streak?`<span>Flow <b>${lxStreak(L.streak)}×</b></span>`:''}<span>Bag ${L.bag.length}</span>${L.sprint?`<span class="lxspr${L.sprintLeft<=10?' low':''}">⏱ ${L.sprintLeft}s</span>`:''}${lxPhone()?`<button class="lxzbtn" data-lx="zoom" aria-pressed="${L.zoom}">🔍 ${L.zoom?'Zoom out':'Zoom in'}</button>`:''}</div>`;
  const btns=L.swap?`<div class="row lxbtns"><button class="btn" data-lx="swapcancel">Cancel</button><button class="btn go" data-lx="swapok"${L.swapSel.size&&L.bag.length>=L.swapSel.size?'':' disabled'}>Swap ${L.swapSel.size||''} tile${L.swapSel.size===1?'':'s'} (uses your turn)</button></div>`
   :`<div class="row lxbtns"><button class="btn go" data-lx="play"${ev&&ev.valid?'':' disabled'}>Play word</button><button class="btn" data-lx="recall"${L.drafts.length?'':' disabled'}>Recall</button><button class="btn" data-lx="shuffle">Shuffle</button><button class="btn" data-lx="hint"${L.hints>0?'':' disabled'}>Hint (${L.hints})</button></div>
    <div class="row lxbtns sm"><button class="btn" data-lx="swap"${L.bag.length?'':' disabled'}>Swap tiles</button><button class="btn" data-lx="pass">Pass turn</button>${T===3&&!L.lesson?`<button class="btn" data-lx="sprint">⏱ 45 s turns: ${S.lxSprint?'On':'Off'}</button>`:''}</div>`;
  const legend=LX_ON[T].map(k=>`<span class="lxlg p-${k}"><i>${LX_SHORT[k]}</i>${LX_NAME[k]}</span>`).join('');
  const log=L.log.length?`<div class="lxlog">${L.log.slice(-4).reverse().map(x=>`<span>T${x.turn}: ${x.txt}</span>`).join('')}</div>`:'';
- $('#board').innerHTML=`${top}${dirHTML}<div class="lxgrid">${cells}</div><div class="lxprev" aria-live="polite">${prev}</div>${L.hint&&L.hint.drafts?`<div class="lxhintbar">Hint: <b>${L.hint.ev.main.word}</b> for ${L.hint.ev.total} points. <button class="btn" data-lx="usehint">Place it</button></div>`:''}<div class="lxrack">${rack}</div>${btns}${log}<details class="lxleg"><summary>Bonus squares on this level</summary><div>${legend}</div></details>`;
+ const ov=document.querySelector('#board .lxvp'),sx=ov?ov.scrollLeft:0,sy=ov?ov.scrollTop:0;
+ $('#board').innerHTML=`${top}${dirHTML}<div class="lxvp${L.zoom?' zoom':''}"><div class="lxgrid${L.zoom?' zoom':''}">${cells}</div></div><div class="lxprev" aria-live="polite">${prev}</div>${L.hint&&L.hint.drafts?`<div class="lxhintbar">Hint: <b>${L.hint.ev.main.word}</b> for ${L.hint.ev.total} points. <button class="btn" data-lx="usehint">Place it</button></div>`:''}<div class="lxrack">${rack}</div>${btns}${log}<details class="lxleg"><summary>Bonus squares on this level</summary><div>${legend}</div></details>`;
+ const vp=document.querySelector('#board .lxvp');
+ if(vp&&L.zoom){if(L.focus){const el=vp.querySelector(`.lxc[data-r="${L.focus[0]}"][data-c="${L.focus[1]}"]`);if(el){vp.scrollLeft=el.offsetLeft-vp.clientWidth/2+el.offsetWidth/2;vp.scrollTop=el.offsetTop-vp.clientHeight/2+el.offsetHeight/2}L.focus=null}else{vp.scrollLeft=sx;vp.scrollTop=sy}}
  lxCtrl();coachMark();
 }
+function lxZoomTo(L){
+ if(!lxPhone()||L.zoom)return;L.zoom=true;L.zoomAuto=true;
+ const d=L.drafts[L.drafts.length-1];if(d){L.focus=[d.r,d.c];return}
+ const last=[...L.last].map(k=>k.split(',').map(Number));
+ L.focus=last.length?last[Math.floor(last.length/2)]:[5,5];
+}
+function lxZoomOut(L){if(L.zoomAuto){L.zoom=false;L.zoomAuto=false}}
 function lxCtrl(){
  const L=G.L,C=G.tut;$('#ctrl').innerHTML=C?exitBtn:'';
  if(!C)info(`Targets: ${LX_TARGET[L.tier][0]} points for 2 stars, ${LX_TARGET[L.tier][1]} for 3 · each hint costs a star`);
@@ -1507,8 +1522,8 @@ function lxTypeLetter(ch){
 function lxEndTurn(txt,keepStreak){
  const L=G.L;L.log.push({turn:L.turn,txt});
  if(!keepStreak)L.streak=0;
- L.turn++;L.hint=null;L.sel=null;L.cur=null;L.sprintLeft=LX_SPRINT;
- if(L.turn>LX_TURNS||!L.rack.length){G.over=true;lxDraw();return setTimeout(lxWin,600)}
+ L.turn++;L.hint=null;L.sel=null;L.cur=null;L.sprintLeft=LX_SPRINT;lxZoomOut(L);
+ if(L.turn>L.turns||!L.rack.length){G.over=true;lxDraw();return setTimeout(lxWin,600)}
  L.dir=lxPickDir(L,L.dir&&L.dir.id);
  lxDraw();
 }
@@ -1547,7 +1562,7 @@ function lxHint(){
 function lxUseHint(){
  const L=G.L;if(!L.hint)return;lxRecall();
  for(const d of L.hint.drafts){const i=L.rack.findIndex(t=>t.id===d.src);if(i<0)continue;let t=L.rack[i];if(t.L!==d.tile.L&&t.flip)t=lxFlip(t);L.rack.splice(i,1);L.drafts.push({r:d.r,c:d.c,tile:t})}
- L.hint=null;sfx.tap();lxDraw();
+ L.hint=null;lxZoomOut(L);sfx.tap();lxDraw();
 }
 function lxAct(a,el){
  const L=G.L;if(!L||G.m!=='l')return;
@@ -1556,7 +1571,7 @@ function lxAct(a,el){
  if(G.over)return;
  if(a==='rack'){const id=el.dataset.v;if(L.swap){L.swapSel.has(id)?L.swapSel.delete(id):L.swapSel.add(id);sfx.pick();return lxDraw()}
   if(L.cur&&!L.sel){/* tap a tile while a typing cursor is set: put it at the cursor */const{r,c}=L.cur;if(lxPlace(id,r,c)){lxAdvanceCursor(L);return lxDraw()}}
-  L.sel=L.sel===id?null:id;sfx.pick();return lxDraw()}
+  L.sel=L.sel===id?null:id;if(L.sel)lxZoomTo(L);sfx.pick();return lxDraw()}
  if(a==='flip'){const i=L.rack.findIndex(t=>t.id===el.dataset.v);if(i>-1){L.rack[i]=lxFlip(L.rack[i]);sfx.pick()}return lxDraw()}
  if(a==='cell'){const r=+el.dataset.r,c=+el.dataset.c;
   if(L.drafts.some(d=>d.r===r&&d.c===c)){lxUnplace(r,c);return lxDraw()}
@@ -1564,7 +1579,8 @@ function lxAct(a,el){
   if(L.sel){lxPlace(L.sel,r,c);L.cur=null;return lxDraw()}
   L.cur=L.cur&&L.cur.r===r&&L.cur.c===c?{r,c,dir:L.cur.dir==='H'?'V':'H'}:{r,c,dir:L.cur?L.cur.dir:'H'};return lxDraw()}
  if(a==='play')return lxPlay();
- if(a==='recall'){lxRecall();L.cur=null;return lxDraw()}
+ if(a==='recall'){lxRecall();L.cur=null;lxZoomOut(L);return lxDraw()}
+ if(a==='zoom'){L.zoom=!L.zoom;L.zoomAuto=false;if(L.zoom){const d=L.drafts[L.drafts.length-1];L.focus=d?[d.r,d.c]:[5,5]}return lxDraw()}
  if(a==='shuffle'){shuffle(Math.random,L.rack);sfx.pick();return lxDraw()}
  if(a==='hint')return lxHint();
  if(a==='usehint')return lxUseHint();
@@ -2089,7 +2105,7 @@ function helpHTML(){
  let li;
  if(m==='r'){const R=G.R,flip=R.k===2;li=[`<b>Goal:</b> make every core calm (cyan)${flip?'':', with no gold segments'}.`,'Tap a core. It changes <b>that core and every core joined to it by a line</b>.',flip?'A change flips a core: calm becomes charged (orange), and charged becomes calm.':'A change adds 1 charge, one gold segment. A full core that gets 1 more resets to calm.',...(R.relay.size?['Hollow cores are relays: they change the cores joined to them, but never themselves.']:[]),'Hover over a core, or press and hold it, to preview what it will change. Slide off to cancel.',"Fewer taps earn more stars. The order of your taps doesn't matter."]}
  else if(m==='t')li=['<b>Goal:</b> make the yellow number exactly.','Tap a number, then an operation (+ − × ÷), then a second number.','Those two numbers are replaced by their result. Keep combining until you hit the target.',"You don't need every number. Every result must be a whole number above zero.",'Faster solves earn more stars. Undo takes back one step.',`Can't hit it exactly? When one of your numbers is within ${TCLOSE[t]} of the target, you can lock it in for 1 star.`];
- else if(m==='l')li=['<b>Goal:</b> score as many points as you can in 8 turns by building words on the board, like a crossword.','Tap a tile, then tap a square. Tiles go in one row or one column with no gaps, and every word they make must be a real word. Tap a placed tile to take it back.','The first word must cover the centre <b>★</b>. After that, every new word must join a word already on the board.','Each tile shows its points. Coloured squares multiply: <b>2L/3L</b> multiply one letter, <b>2W/3W</b> the whole word. Using all 7 tiles in one move adds 35.',['<b>Sprout:</b> only 2L and 2W squares. Stuck? A hint shows a good move.','<b>Climber:</b> adds 3L and 3W squares, and a <b>Directive</b> card each turn: meet it for bonus points.','<b>Ace:</b> meet Directives on back-to-back turns to build a <b>Flow Streak</b> (1.25× up to 2×). <b>V×3</b> squares triple a vowel and <b>C×3</b> squares triple a consonant, each +8.','<b>Wizard:</b> blue <b>Flip tiles</b> switch between two letters (tap ⇄). <b>⚡ Shift nodes</b> add 10 and turn one new tile into a Flip tile. You can turn on 45-second turns.'][t],'Stuck? Swap tiles or pass. Either one uses your turn.','On a keyboard: tap an empty square, type your letters, then press Enter.',`Stars: ${LX_TARGET[t][0]} points for 2 stars, ${LX_TARGET[t][1]} for 3. Each hint you use costs a star.`];
+ else if(m==='l')li=[`<b>Goal:</b> score as many points as you can in ${LX_TURNS_T[t]} turns by building words on the board, like a crossword.`,'Tap a tile, then tap a square. Tiles go in one row or one column with no gaps, and every word they make must be a real word. Tap a placed tile to take it back. On a phone the board zooms in while you place tiles; use 🔍 to zoom in or out yourself.','The first word must cover the centre <b>★</b>. After that, every new word must join a word already on the board.','Each tile shows its points. Coloured squares multiply: <b>2L/3L</b> multiply one letter, <b>2W/3W</b> the whole word. Using all 7 tiles in one move adds 35.',['<b>Sprout:</b> only 2L and 2W squares. Stuck? A hint shows a good move.','<b>Climber:</b> adds 3L and 3W squares, and a <b>Directive</b> card each turn: meet it for bonus points.','<b>Ace:</b> meet Directives on back-to-back turns to build a <b>Flow Streak</b> (1.25× up to 2×). <b>V×3</b> squares triple a vowel and <b>C×3</b> squares triple a consonant, each +8.','<b>Wizard:</b> blue <b>Flip tiles</b> switch between two letters (tap ⇄). <b>⚡ Shift nodes</b> add 10 and turn one new tile into a Flip tile. You can turn on 45-second turns.'][t],'Stuck? Swap tiles or pass. Either one uses your turn.','On a keyboard: tap an empty square, type your letters, then press Enter.',`Stars: ${LX_TARGET[t][0]} points for 2 stars, ${LX_TARGET[t][1]} for 3. You get ${LX_HINTS_T[t]} hints, and each one you use costs a star.`];
  else if(m==='k')li=['<b>Goal:</b> climb the pyramid. Each row is the row above plus <b>one new letter</b>, rearranged into a real word.','Every letter has a number: A=1, B=2 … Z=26. Each row shows the sum of its letters. Subtract the row above to find the new letter, then tap it or type its number.','Then build the word from the letters. Vowels (A, E, I, O, U) go in the <b>●</b> spots. Any real word that fits counts.',['<b>Sprout:</b> the difference (+N) is shown and the A–Z guide is open.','<b>Climber:</b> do the subtraction yourself. Opening the A–Z guide costs 1 ♥.','<b>Ace:</b> vowels count <b>×2</b> in every sum, so halve the difference when the new letter is a vowel. The A–Z guide costs 1 ♥.','<b>Wizard:</b> vowels ×2, and from row 2 the letters stay hidden: type each word yourself. The A–Z guide costs 1 ♥.'][t],'<b>A–Z guide:</b> free on Sprout. From Climber up, opening it costs 1 ♥ for that round.','<b>Skip the math:</b> if you can already see the word, tap <b>I know the word</b> and type it for bonus points. A wrong word costs a life.',`You have 5 ♥. A wrong letter or a wrong word costs one. 3 stars: 4 or more ♥ left and under ${fmt(CQPAR[t])}.`];
  else if(m==='e')li=['<b>Goal:</b> watch the pads light up, then send the sequence back. Every time you get it right, it grows by one pad.',`<b>${XT[t].name}:</b> ${XT[t].how}`,'One mistake ends the run. Your result is the longest sequence you completed.','The flashes get a little faster as the sequence grows.',`Stars at ${XT[t].th.join(', ')} pads. On a keyboard, press the pad numbers.`]
  else if(m==='u')li=['<b>Goal:</b> clear as many targets as you can before time runs out.','Tap tiles that make the target exactly, using at least two tiles. Tap a tile again to unpick it.',t>=2?'Yellow targets are sums: add. Purple ×-targets are products: multiply.':'Every target is a sum: add the tiles.','Going over the target, or picking a number that cannot make it, resets your pick and your combo.','Clear again within 4 seconds to grow your combo, up to ×5 points.',t<3?'Each clear adds 1 second to the clock.':'At level 4 there are no bonus seconds.','Stuck? Tap New target, which costs 3 seconds. The clock starts on your first tap.']
@@ -2110,7 +2126,7 @@ const CONFIG={
  launch:'2026-12-11', // Gauntlet #1 is played on this date
  cryptiqFrom:'2027-01-01' // CRYPTIQ joins the Gauntlet's logic round from this date
 };
-const APP_VERSION='v12-28g'; /* change with every upload, e.g. v12-14a */
+const APP_VERSION='v12-28i'; /* change with every upload, e.g. v12-14a */
 const PREVIEW='https://claude.ai/artifact/Vxh4kir38ncNFs51TwbaSn';
 const isPreview=()=>!/^https?:$/.test(location.protocol)||/claude|anthropic|usercontent|^localhost$|^127\./.test(location.hostname||'');
 function siteURL(){if(CONFIG.site)return CONFIG.site.replace(/\/?$/,'/');return isPreview()?PREVIEW:location.origin+location.pathname}
