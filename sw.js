@@ -1,8 +1,9 @@
 /* MENTIQ offline support. Change VERSION whenever the site files change. */
-const VERSION = 'mentiq-2026-12-23a';
+const VERSION = 'mentiq-2026-12-28g';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'privacy.html',
   'fonts/outfit-400.woff2', 'fonts/outfit-500.woff2', 'fonts/outfit-600.woff2', 'fonts/outfit-800.woff2',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
+  'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png',
+  'lexiq-words-v1.txt'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
