@@ -2,7 +2,7 @@
   "id": "./",
   "name": "MENTIQ: Brain Games",
   "short_name": "MENTIQ",
-  "description": "Fourteen brain games that make math feel like play, with a 3-minute Daily Gauntlet.",
+  "description": "A new 3-minute brain challenge every day, plus quick games for logic, memory, words, speed and strategy.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
